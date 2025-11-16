@@ -1,0 +1,25 @@
+[package]
+name = "xdg-desktop-portal-wlr-rs"
+version = "0.1.0"
+edition = "2021"
+authors = ["Joel Winarske <joel.winarske@gmail.com>"]
+description = "A Rust implementation of xdg-desktop-portal-wlr"
+license = "MIT"
+repository = "https://github.com/jwinarske/xdg-desktop-portal-wlr-rs"
+
+[[bin]]
+name = "xdg-desktop-portal-wlr-rs"
+path = "src/main.rs"
+
+[lib]
+name = "xdg_desktop_portal_wlr_rs"
+path = "src/lib.rs"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+zbus = "4.4"
+tokio = { version = "1.40", features = ["full"] }
+anyhow = "1.0"
+
+[dev-dependencies]
+tokio = { version = "1.40", features = ["test-util"] }
